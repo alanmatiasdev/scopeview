@@ -15,7 +15,7 @@ scopeview-core = { path = "../core" }
 scopeview-i18n = { path = "../i18n" }
 scopeview-imaging = { path = "../imaging" }
 scopeview-record = { path = "../record" }
-eframe = "0.37"
+eframe = "0.38"
 image = { version = "0.25", default-features = false }
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 directories = "6"
